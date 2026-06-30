@@ -1,0 +1,21 @@
+{
+  "agent": "openclaw",
+  "root": "/data/workspace",
+  "memory_path": "memory",
+  "files": {
+    "SOUL.md": "{memory_path}/SOUL.md",
+    "IDENTITY.md": "{memory_path}/IDENTITY.md",
+    "RULES.md": "{memory_path}/RULES.md",
+    "TOOLS.md": "{memory_path}/TOOLS.md",
+    "projectbrief.md": "{memory_path}/project_{PROJECT}/projectbrief.md",
+    "productContext.md": "{memory_path}/project_{PROJECT}/productContext.md",
+    "activeContext.md": "{memory_path}/project_{PROJECT}/activeContext.md",
+    "systemPatterns.md": "{memory_path}/project_{PROJECT}/systemPatterns.md",
+    "techContext.md": "{memory_path}/project_{PROJECT}/techContext.md",
+    "progress.md": "{memory_path}/project_{PROJECT}/progress.md"
+  },
+  "projects": {
+    "kanban_gcp": "kanban_gcp",
+    "railway_openclaw": "railway_openclaw"
+  }
+}

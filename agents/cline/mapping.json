@@ -1,0 +1,25 @@
+{
+  "agent": "cline",
+  "root": "~/.cline",
+  "worktree_root": "worktrees/{HASH}",
+  "memory_path": "worktrees/{HASH}/memory",
+  "files": {
+    "SOUL.md": "{memory_path}/SOUL.md",
+    "IDENTITY.md": "{memory_path}/IDENTITY.md",
+    "RULES.md": "{memory_path}/RULES.md",
+    "TOOLS.md": "{memory_path}/TOOLS.md",
+    "projectbrief.md": "{memory_path}/projectbrief.md",
+    "productContext.md": "{memory_path}/productContext.md",
+    "activeContext.md": "{memory_path}/activeContext.md",
+    "systemPatterns.md": "{memory_path}/systemPatterns.md",
+    "techContext.md": "{memory_path}/techContext.md",
+    "progress.md": "{memory_path}/progress.md"
+  },
+  "worktrees": {
+    "17d6e": "subscription_manager_1",
+    "2f647": "subscription_manager_2",
+    "41e78": "subscription_manager_3",
+    "f2c4c": "subscription_manager_4",
+    "f5e53": "subscription_manager_5"
+  }
+}
